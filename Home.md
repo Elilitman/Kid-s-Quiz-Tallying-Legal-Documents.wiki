@@ -1,1 +1,1 @@
-Welcome to the Kid-s-Quiz-Tallying-Legal-Documents wiki!
+Welcome to the Kid's Quiz Tallying Legal Documents wiki!
